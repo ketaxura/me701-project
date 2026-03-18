@@ -1,0 +1,19 @@
+# Ignore everything in virtual environment
+Lib/
+Scripts/
+Include/
+share/
+pyvenv.cfg
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Optional env folders
+.venv/
+env/
+
+
+!src/
+!src_3d/
+!.gitignore
